@@ -2,15 +2,15 @@ module.exports = {
   port: process.env.PORT || 3000,
 
   // used by /api/admin/export and /api/admin/reset
-  adminKey: 'shopledger-admin-2021',
+  adminKey: process.env.SHOPLEDGER_ADMIN_KEY || '',
 
   shop: {
-    name: 'Corner Shop Kirana & Wholesale',
-    tagline: 'Est. 1998 • FMCG, Staples & Bulk Provisions',
-    address: '14 Market Road, Sadashiv Peth, Pune 411030',
-    phone: '+91 20 2447 8910',
-    gstin: '27AAAAA0000A1Z5',
-    stateCode: '27 (Maharashtra)'
+    name: 'ShopLedger Demo Store',
+    tagline: 'Public demo instance',
+    address: '',
+    phone: '',
+    gstin: '',
+    stateCode: ''
   },
 
   tax: {
